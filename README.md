@@ -33,4 +33,10 @@ brew install rfc1180/tap/headerscan
 
 # Generate and CI-check GitHub-compatible Markdown tables of contents
 brew install rfc1180/tap/mdtoc
+
+# Generate local dev TLS certificates and private CAs with SANs
+brew install rfc1180/tap/certgen
+
+# IPv4/IPv6 CIDR subnet math, splitting, merging, and overlap checks
+brew install rfc1180/tap/cidrkit
 ```
