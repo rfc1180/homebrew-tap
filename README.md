@@ -39,4 +39,10 @@ brew install rfc1180/tap/certgen
 
 # IPv4/IPv6 CIDR subnet math, splitting, merging, and overlap checks
 brew install rfc1180/tap/cidrkit
+
+# Parse, edit, strip tracking params, and encode/decode URLs
+brew install rfc1180/tap/urlkit
+
+# Deterministic directory hashing, manifest sealing, and integrity checks
+brew install rfc1180/tap/hashdir
 ```
