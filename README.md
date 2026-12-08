@@ -1,5 +1,7 @@
 # homebrew-tap
 
+[![CI](https://github.com/rfc1180/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/rfc1180/homebrew-tap/actions/workflows/ci.yml)
+
 Official Homebrew tap for zero-dependency CLI tools by [rfc1180](https://github.com/rfc1180).
 
 ## Install
@@ -25,4 +27,10 @@ brew install rfc1180/tap/jwtpeek
 
 # Instant local git repository analytics, churn hotspots, and bus factor
 brew install rfc1180/tap/gitpulse
+
+# Audit HTTP security headers, cookies, and redirect chains (A+ to F grade)
+brew install rfc1180/tap/headerscan
+
+# Generate and CI-check GitHub-compatible Markdown tables of contents
+brew install rfc1180/tap/mdtoc
 ```
