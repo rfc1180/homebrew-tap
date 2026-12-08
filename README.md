@@ -19,4 +19,10 @@ brew install rfc1180/tap/httpprobe
 
 # Bulk TLS/SSL certificate, chain, and expiry auditor
 brew install rfc1180/tap/certwatch
+
+# Offline JWT decoder, expiry checker, and HS/RS/ES signature verifier
+brew install rfc1180/tap/jwtpeek
+
+# Instant local git repository analytics, churn hotspots, and bus factor
+brew install rfc1180/tap/gitpulse
 ```
