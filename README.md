@@ -1,0 +1,22 @@
+# homebrew-tap
+
+Official Homebrew tap for zero-dependency CLI tools by [rfc1180](https://github.com/rfc1180).
+
+## Install
+
+```bash
+brew tap rfc1180/tap
+```
+
+Or install any tool directly in one command:
+
+```bash
+# Catch, inspect, store, and replay webhooks locally
+brew install rfc1180/tap/hookbox
+
+# Concurrent HTTP/API latency profiler (DNS, TLS, TTFB, p50/p95/p99) & CI SLA gates
+brew install rfc1180/tap/httpprobe
+
+# Bulk TLS/SSL certificate, chain, and expiry auditor
+brew install rfc1180/tap/certwatch
+```
