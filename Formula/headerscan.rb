@@ -1,8 +1,8 @@
 class Headerscan < Formula
   desc "Zero-dependency Go CLI to audit HTTP security headers, cookies, and redirect chains"
   homepage "https://github.com/rfc1180/headerscan"
-  url "https://github.com/rfc1180/headerscan/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "7c34d59e2e1d08bc7a38f2a7e7e54e4fcb81cd489eb4c4c229fd6731e6524d28"
+  url "https://github.com/rfc1180/headerscan/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "383056111ecc08eb0230ea2904f9b72f7e7af3ad00324c00f19f7bf68bdeb278"
   license "MIT"
 
   depends_on "go" => :build
