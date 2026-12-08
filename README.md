@@ -49,6 +49,4 @@ brew install rfc1180/tap/hashdir
 # Unix/ISO-8601 timestamp conversion, multi-timezone clocks, and duration math
 brew install rfc1180/tap/timekit
 
-# Concurrent disk-usage analyzer and dev bloat finder (node_modules, target, .venv)
-brew install rfc1180/tap/diskhog
 ```
