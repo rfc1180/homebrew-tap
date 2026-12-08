@@ -1,8 +1,8 @@
 class Jwtpeek < Formula
   desc "Zero-dependency Go CLI to decode, inspect expiry, and verify JWT signatures offline"
   homepage "https://github.com/rfc1180/jwtpeek"
-  url "https://github.com/rfc1180/jwtpeek/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "c8b29cdce300b9392455b6a35dcca65616a364fdd3c7817b89def022470bb386"
+  url "https://github.com/rfc1180/jwtpeek/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "7ce2318139a7ac4d407214c4eaa27d04372b3299536eb28838f1b518efc1124d"
   license "MIT"
 
   depends_on "go" => :build

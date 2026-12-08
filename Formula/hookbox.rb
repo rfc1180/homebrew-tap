@@ -1,8 +1,8 @@
 class Hookbox < Formula
   desc "Zero-dependency Go CLI to catch, inspect, store, and replay webhooks locally"
   homepage "https://github.com/rfc1180/hookbox"
-  url "https://github.com/rfc1180/hookbox/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1eb46c80722f65687afbf3da50a6b2d7d2da66fb1e07ff2de7be6ce6c1a220b4"
+  url "https://github.com/rfc1180/hookbox/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "d23ee129f81adff677e539bfba0f0581dea12421f7ca8a279f867b594006a826"
   license "MIT"
 
   depends_on "go" => :build
